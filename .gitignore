@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Databases (WAL creates the -wal/-shm siblings)
+*.db
+*.db-wal
+*.db-shm
+wallet.db*
+
+# Scratch
+scratch.py
+_smoke.py
